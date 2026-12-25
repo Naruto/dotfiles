@@ -70,3 +70,11 @@
     trustExitCode = true
 [ghq]
     root = ~/projects/
+[branch "develop"]
+	deleteMerged = false
+[branch "main"]
+	deleteMerged = false
+[branch "master"]
+	deleteMerged = false
+[branch "dev"]
+	deleteMerged = false
